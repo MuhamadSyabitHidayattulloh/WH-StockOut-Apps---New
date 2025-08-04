@@ -1,0 +1,21 @@
+{
+  "light": {
+    "color-primary-default": "#3366FF",
+    "color-success-default": "#00E096",
+    "color-warning-default": "#FFC900",
+    "color-danger-default": "#FF3D71",
+    "color-info-default": "#0095FF",
+    "background-basic-color-1": "#FFFFFF",
+    "text-basic-color": "#222B45"
+  },
+  "dark": {
+    "color-primary-default": "#3366FF",
+    "color-success-default": "#00E096",
+    "color-warning-default": "#FFC900",
+    "color-danger-default": "#FF3D71",
+    "color-info-default": "#0095FF",
+    "background-basic-color-1": "#1A2138",
+    "text-basic-color": "#E4E9F2"
+  }
+}
+
